@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Novo Ciclo | Lavanderia Self Service em São João del Rei</title>
+
+  <meta name="description" content="Lavanderia self service em São João del Rei. Lavagem e secagem por R$ 16,90. Praticidade e economia. Aberto todos os dias, das 5h às 0h.">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-SEU_ID_AQUI"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-SEU_ID_AQUI');
+
+    function trackMapClick() {
+      if (typeof gtag !== 'undefined') {
+        gtag('event', 'conversion', {
+            'send_to': 'AW-SEU_ID_AQUI/SEU_LABEL_AQUI'
+        });
+      }
+      console.log("Track: Direcionando para o Google Maps...");
+    }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <style>
+    :root {
+      --primary: #e4582b;
+      --primary-hover: #c4461f;
+      --maps-blue: #4285F4;
+      --dark: #1f2933;
+      --gray: #6b7280;
+      --bg: #f4f5f7;
+      --white: #ffffff;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+    body { background: var(--bg); color: var(--dark); line-height: 1.6; padding-top: 80px; }
+    .container { max-width: 1100px; margin: auto; padding: 20px; }
+    section { margin-bottom: 60px; }
+
+    /* Header */
+    header { background: var(--white); padding: 15px 0; position: fixed; top: 0; width: 100%; z-index: 1000; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+    .nav-container { max-width: 1100px; margin: auto; display: flex; justify-content: center; }
+    .logo-img { height: 50px; }
+
+    /* Hero */
+    .hero { display: grid; grid-template-columns: 1.2fr 0.8fr; background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+    .hero-text { padding: 60px; display: flex; flex-direction: column; gap: 20px; }
+    h1 { font-size: 40px; font-weight: 800; line-height: 1.1; }
+    .price-box { display: flex; gap: 15px; margin: 10px 0; }
+    .price { background: #111827; color: #fff; padding: 15px 20px; border-radius: 14px; flex: 1; }
+    .price strong { font-size: 24px; display: block; }
+    .hero-img img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Passos */
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 30px; }
+    .step-card { background: var(--white); padding: 30px; border-radius: var(--radius); text-align: center; }
+    .step-number { background: var(--primary); color: #fff; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-weight: 800; }
+
+    /* Feedback */
+    .feedback-box { background: var(--white); padding: 40px; border-radius: var(--radius); display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 40px; align-items: center; }
+    .feedback-img img { width: 100%; border-radius: var(--radius); }
+    .testimonial { font-style: italic; border-left: 4px solid var(--primary); padding-left: 20px; font-size: 18px; }
+
+    /* Botão Flutuante de Rota (Metrificado) */
+    .float-maps {
+      position: fixed; bottom: 30px; right: 30px;
+      background: var(--maps-blue); color: #fff;
+      padding: 18px 30px; border-radius: 50px;
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 800; text-decoration: none;
+      box-shadow: 0 10px 25px rgba(66, 133, 244, 0.4);
+      z-index: 1000; transition: 0.3s;
+    }
+    .float-maps:hover { transform: scale(1.05); background: #3367d6; }
+
+    /* Footer Social Buttons */
+    .footer-socials { display: flex; gap: 10px; margin-top: 15px; }
+    .btn-social { 
+      padding: 10px 15px; border-radius: 8px; text-decoration: none; color: #fff; font-size: 14px; font-weight: 600; display: flex; align-items: center; gap: 8px;
+    }
+    .bg-whatsapp { background: #25d366; }
+    .bg-instagram { background: #e1306c; }
+
+    /* Footer */
+    footer { background: #111827; color: #fff; padding: 60px 20px 30px; }
+    .footer-content { max-width: 1100px; margin: auto; display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 40px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 40px; }
+
+    @media (max-width: 900px) {
+      .hero, .steps-grid, .feedback-box, .footer-content { grid-template-columns: 1fr; }
+      .float-maps { bottom: 20px; right: 20px; left: 20px; justify-content: center; }
+      .hero-img { order: -1; height: 200px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <img src="img/logo-completa.png" alt="Novo Ciclo" class="logo-img">
+  </div>
+</header>
+
+<a href="https://www.google.com/maps/dir/?api=1&destination=Novo+Ciclo+Lavanderia+Sete+de+Setembro+229+SJDR" class="float-maps" target="_blank" onclick="trackMapClick()">
+  <i class="fas fa-map-marker-alt"></i> TRAÇAR ROTA AGORA
+</a>
+
+<div class="container">
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Sua roupa limpa e seca em menos de 1 hora.</h1>
+      <p>A primeira lavanderia Self Service de SJDR. </p>
+      <p>Sabão e amaciante de linha industrial inclusos.✅</p>
+      <div class="price-box">
+        <div class="price"><span>LAVAGEM</span><strong>R$ 16,90</strong></div>
+        <div class="price"><span>SECAGEM</span><strong>R$ 16,90</strong></div>
+      </div>
+      <p>🕒 Aberto <strong>05:00 às 00:00</strong> (Todos os dias)</p>
+    </div>
+    <div class="hero-img">
+      <img src="img/hero-interior.jpg" alt="Lavanderia">
+    </div>
+  </section>
+
+  <section>
+    <h2 style="text-align: center; margin-bottom: 30px;">É muito simples de usar</h2>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-number">1</div>
+        <p>Coloque as roupas na máquina (até 20kg).</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">2</div>
+        <p>Pague no totem via Cartão ou Pix.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">3</div>
+        <p>Aguarde o ciclo e pronto! Roupas limpas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="feedback-box">
+    <div class="feedback-img">
+      <img src="img/imgclientes-satisfeitos.png" alt="Clientes">
+    </div>
+    <div>
+      <h2>O que nossos clientes dizem</h2>
+      <div class="testimonial">
+        "Praticidade incrível para quem tem o dia corrido. Super recomendo!"
+      </div>
+      <p style="margin-top:10px;"><strong>— Cliente Local</strong></p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="footer-content">
+    <div>
+      <img src="img/logo-completa.png" alt="Logo" style="height: 40px; filter: brightness(0) invert(1);">
+      <p style="margin-top:15px; color:#cbd5e1;">A revolução na forma de lavar roupas em São João del Rei.</p>
+      <div class="footer-socials">
+        <a href="https://wa.me/5532988870098" class="btn-social bg-whatsapp" target="_blank">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="https://www.instagram.com/novociclo.lavanderia" class="btn-social bg-instagram" target="_blank">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+      </div>
+    </div>
+    <div>
+      <h4 style="color:var(--primary); margin-bottom:15px;">Contato</h4>
+      <p>(32) 98887-0098</p>
+      <p>@novociclo.lavanderia</p>
+    </div>
+    <div>
+      <h4 style="color:var(--primary); margin-bottom:15px;">Endereço</h4>
+      <p>Av. Sete de Setembro, 229</p>
+      <p>Matozinhos, SJDR - MG</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 Novo Ciclo Lavanderia | Desenvolvido por Luís Gustavo
+  </div>
+</footer>
+
+</body>
+</html>
